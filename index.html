@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Si Programmer Lucu</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    min-height:100vh;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.hero{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.hero img{
+    width:150px;
+    border-radius:50%;
+    border:5px solid #ff69b4;
+}
+
+.hero h1{
+    margin-top:15px;
+    font-size:2.5rem;
+}
+
+.hero p{
+    margin-top:10px;
+    color:#666;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff69b4;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.section{
+    margin-top:30px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.section h2{
+    margin-bottom:15px;
+    color:#ff69b4;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#ffe0f0;
+    padding:10px 15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff0f7;
+    padding:20px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:white;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <img src="https://i.pravatar.cc/300" alt="foto">
+        <h1>👨‍💻 Halo, Saya Budi!</h1>
+        <p>Programmer | Pemburu Bug | Penikmat Kopi ☕</p>
+
+        <a href="#" class="btn">Hubungi Saya 🚀</a>
+    </div>
+
+    <div class="section">
+        <h2>🙋 Tentang Saya</h2>
+        <p>
+            Saya adalah seorang programmer yang suka membuat website,
+            belajar teknologi baru, dan kadang-kadang bertarung dengan bug
+            sampai jam 2 pagi. 😆
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🛠 Skill</h2>
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Python</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📂 Proyek Saya</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>🍔 Website Kuliner</h3>
+                <p>Website rekomendasi makanan terenak di kota.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎮 Game Tebak Angka</h3>
+                <p>Game sederhana menggunakan JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤖 Chatbot Mini</h3>
+                <p>Bot lucu yang bisa menjawab pertanyaan dasar.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📞 Kontak</h2>
+        <p>📧 emailkamu@gmail.com</p>
+        <p>📱 08xxxxxxxxxx</p>
+        <p>📍 Jawa Barat, Indonesia</p>
+    </div>
+
+    <footer>
+        Dibuat dengan ❤️ dan kopi ☕
+    </footer>
+
+</div>
+
+</body>
+</html>
